@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TokoKu - E-Commerce Siap Pakai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>TokoKu</h1>
+    <button class="cart-btn" onclick="toggleCart()">Keranjang (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <div class="container">
+    <h2 class="section-title">Katalog Produk</h2>
+    <div class="product-grid" id="product-list"></div>
+  </div>
+
+  <!-- Modal Keranjang -->
+  <div class="modal" id="cart-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Keranjang Belanja</h3>
+        <button class="close-btn" onclick="toggleCart()">&times;</button>
+      </div>
+      <div id="cart-items"></div>
+      <div class="cart-total">Total: Rp <span id="cart-total">0</span></div>
+      <button class="checkout-btn" onclick="checkoutWA()">Pesan via WhatsApp</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
